@@ -1,0 +1,80 @@
+/* * means css applies to eaverything on my site */
+* {
+    
+    line-height: 1.5;
+    text-align: center;
+
+}
+body {
+    background-color:#000435;
+    color: #F8FAFC;
+}
+.title {
+        display:inline-block;
+}
+header {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+}
+nav {
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+}
+img {
+    margin-right: auto;
+}
+.nav-links {
+    display: flex;
+    margin: 0 auto;
+}
+nav a {
+    
+
+    font-weight: bold;
+    text-decoration: none;
+    padding: 8px 10px;
+    display: inline-block;
+}
+
+nav2 a {
+       background-color: #ffffff;
+    color: #000000;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 8px 10px;
+    display: inline-block;
+    
+    
+}
+
+.AlexVideo1 {
+    display: flex;
+    justify-content: center;
+    gap: 16px
+    
+    
+}
+
+nav3 a {
+    background-color: #ffffff;
+    color: #000000;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 8px 10px;
+    display: inline;
+}
+
+footer a {
+    margin-top: 300px;
+}
+
+.OilLaneImg {
+    display: flex;
+    justify-content: center;
+    gap: 16px
+}
+.OilPatternH2 {
+   
+}
